@@ -1,6 +1,6 @@
 # T3 Code themes
 
-Custom themes for [T3 Code](https://github.com/pingdotgg/t3code), the agent app. Each theme adds animated effects that react to what your threads are doing.
+Custom themes for [T3 Code](https://github.com/pingdotgg/t3code), the agent app. Themes can change colors, layout, and how the app responds to thread activity.
 
 Made by [@beardwhocodes](https://x.com/beardwhocodes) on X.
 
@@ -9,6 +9,7 @@ Made by [@beardwhocodes](https://x.com/beardwhocodes) on X.
 | Theme | Preview | What it does |
 |---|---|---|
 | [Deep Field](themes/deep-field/) | <img src="themes/deep-field/flight.gif" width="320" alt="Deep Field theme: planets drift past behind a T3 Code thread"> | A shuttle cockpit with gunmetal control panels. A slow flight through a solar system plays through the window, with warp streaks while the thread works. |
+| [Paradox](themes/paradox/) | <img src="themes/paradox/dark.png" width="320" alt="Paradox theme with a charcoal navigation rail, compact thread groups, and a wide composer"> | A Paradev-inspired layout with copper accents, compact thread groups, and light and dark palettes. |
 
 ## Install a theme
 
