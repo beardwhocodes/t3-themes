@@ -42,6 +42,6 @@ t3 theme set themes/deep-field/deep-field.json
 - With `prefers-reduced-motion`, the animation stops.
 - The status lights and the warp effect read the thread status from the sidebar row's label. A T3 Code update can break them.
 - The window frame adds a small margin around the thread area.
-- The CSS uses 21,509 characters. Older T3 Code versions cap theme CSS at 20,000 characters and do not load this theme.
+- The CSS uses 21,481 characters. Older T3 Code versions cap theme CSS at 20,000 characters and do not load this theme.
 
 Made by [@beardwhocodes](https://x.com/beardwhocodes).

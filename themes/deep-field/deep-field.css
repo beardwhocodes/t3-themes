@@ -13,7 +13,6 @@
   flex: none;
   inline-size: 0.95em;
   block-size: 0.95em;
-  margin-inline-end: 0.3em;
   vertical-align: -0.12em;
   background-color: var(--link-kind-color);
   -webkit-mask: var(--link-kind-icon) center / contain no-repeat;
