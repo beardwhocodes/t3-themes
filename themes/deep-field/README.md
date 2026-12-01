@@ -20,7 +20,7 @@ You sit in a shuttle cockpit. The thread area is the window, and a slow flight t
 - A blue edge on the open thread, and a thin light that moves along the bottom of the header.
 - Brighter secondary text, composer hints, and keyboard focus rings.
 - A soft light outline on project icons, so black icons stay visible.
-- GitHub links in chat show their kind: a green pull request icon or a blue issue icon.
+- GitHub links in chat show their kind with the sidebar's icons: a pull request icon or an issue icon.
 
 | Normal flight (6x speed) | Warp while Working (2x speed) |
 |---|---|
@@ -42,6 +42,6 @@ t3 theme set themes/deep-field/deep-field.json
 - With `prefers-reduced-motion`, the animation stops.
 - The status lights and the warp effect read the thread status from the sidebar row's label. A T3 Code update can break them.
 - The window frame adds a small margin around the thread area.
-- The CSS uses 21,481 characters. Older T3 Code versions cap theme CSS at 20,000 characters and do not load this theme.
+- The CSS uses 21,702 characters. Older T3 Code versions cap theme CSS at 20,000 characters and do not load this theme.
 
 Made by [@beardwhocodes](https://x.com/beardwhocodes).

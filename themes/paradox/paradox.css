@@ -378,7 +378,7 @@
   }
 }
 
-/* Tell GitHub pull request links from issue links in chat: own icon and color for each. */
+/* Tell GitHub pull request links from issue links in chat, with the sidebar's icons and open-state green. */
 .chat-markdown a[href^="https://github.com/"]:is([href*="/pull/"], [href*="/issues/"]) svg {
   display: none !important;
 }
@@ -396,19 +396,19 @@
 }
 
 .chat-markdown a[href^="https://github.com/"][href*="/pull/"] {
-  --paradev-link-kind-icon: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='18' cy='18' r='3'/><circle cx='6' cy='6' r='3'/><path d='M13 6h3a2 2 0 0 1 2 2v7'/><path d='M6 9v12'/></svg>");
-  --paradev-link-kind-color: #1a7f37;
+  --paradev-link-kind-icon: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='5' cy='6' r='3'/><path d='M5 9v12'/><circle cx='19' cy='18' r='3'/><path d='m15 9-3-3 3-3'/><path d='M12 6h5a2 2 0 0 1 2 2v7'/></svg>");
+  --paradev-link-kind-color: var(--color-emerald-600, #009966);
 }
 
 .chat-markdown a[href^="https://github.com/"][href*="/issues/"] {
   --paradev-link-kind-icon: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='12' r='10'/><circle cx='12' cy='12' r='1'/></svg>");
-  --paradev-link-kind-color: #305eaa;
+  --paradev-link-kind-color: var(--color-emerald-600, #009966);
 }
 
 .dark .chat-markdown a[href^="https://github.com/"][href*="/pull/"] {
-  --paradev-link-kind-color: #3fb950;
+  --paradev-link-kind-color: color-mix(in srgb, var(--color-emerald-300, #5ee9b5) 90%, transparent);
 }
 
 .dark .chat-markdown a[href^="https://github.com/"][href*="/issues/"] {
-  --paradev-link-kind-color: #8cb6f3;
+  --paradev-link-kind-color: color-mix(in srgb, var(--color-emerald-300, #5ee9b5) 90%, transparent);
 }
