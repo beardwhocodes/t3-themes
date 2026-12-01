@@ -1,6 +1,6 @@
 # Paradox
 
-A Paradev-inspired T3 Code theme with warm charcoal in dark mode, soft off-white in light mode, and copper accents. It adds a left navigation rail, a wide composer, and compact single-line rows in Pinned and Sessions.
+A Paradev-inspired T3 Code theme with warm charcoal in dark mode, soft off-white in light mode, and copper accents. It adds a left navigation rail, a wide composer, and compact single-line rows in Pinned and Sessions. GitHub links in chat show their kind: a green pull request icon or a blue issue icon.
 
 | Dark | Light |
 | --- | --- |

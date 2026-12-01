@@ -31,7 +31,7 @@ T3 Code rejects a theme that breaks these rules:
 
 - `version` must be `1`.
 - `colors` must be present. To keep the default look, copy `T3_CODE_LIGHT_THEME_COLORS` and `T3_CODE_DARK_THEME_COLORS` from `packages/shared/src/themePalettes.ts` in the T3 Code source. Put the dark palette in `variants.dark`.
-- `css` must be 20,000 characters or fewer.
+- `css` must be 100,000 characters or fewer. Older T3 Code versions cap it at 20,000 and reject a longer theme.
 - The CSS must not use `@import` or external URLs. `url()` works only with `data:` URIs. Encode `#` as `%23` and `%` as `%25` in an inline SVG.
 
 ## CSS hooks
@@ -53,7 +53,7 @@ These hooks also work, but they are not on the stable list, so a T3 Code update 
 - `.dark` on the root element marks dark mode.
 - `var(--sidebar)` is the sidebar color from the theme palette.
 
-To stay under the 20,000-character limit, put colors in the palette, not in CSS. Palette roles cost no CSS characters.
+To keep the CSS short, put colors in the palette, not in CSS. Palette roles cost no CSS characters.
 
 Keep text readable. Keep effects behind the timeline, and respect `prefers-reduced-motion`.
 

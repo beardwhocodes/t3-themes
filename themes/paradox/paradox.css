@@ -377,3 +377,39 @@
     opacity: 0.8;
   }
 }
+
+/* Tell GitHub pull request links from issue links in chat: own icon and color for each. */
+.chat-markdown a[href^="https://github.com/"]:is([href*="/pull/"], [href*="/issues/"]) svg {
+  display: none !important;
+}
+
+.chat-markdown a[href^="https://github.com/"]:is([href*="/pull/"], [href*="/issues/"])::before {
+  content: "";
+  display: inline-block;
+  flex: none;
+  inline-size: 0.95em;
+  block-size: 0.95em;
+  margin-inline-end: 0.3em;
+  vertical-align: -0.12em;
+  background-color: var(--paradev-link-kind-color);
+  -webkit-mask: var(--paradev-link-kind-icon) center / contain no-repeat;
+  mask: var(--paradev-link-kind-icon) center / contain no-repeat;
+}
+
+.chat-markdown a[href^="https://github.com/"][href*="/pull/"] {
+  --paradev-link-kind-icon: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='18' cy='18' r='3'/><circle cx='6' cy='6' r='3'/><path d='M13 6h3a2 2 0 0 1 2 2v7'/><path d='M6 9v12'/></svg>");
+  --paradev-link-kind-color: #1a7f37;
+}
+
+.chat-markdown a[href^="https://github.com/"][href*="/issues/"] {
+  --paradev-link-kind-icon: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='12' r='10'/><circle cx='12' cy='12' r='1'/></svg>");
+  --paradev-link-kind-color: #305eaa;
+}
+
+.dark .chat-markdown a[href^="https://github.com/"][href*="/pull/"] {
+  --paradev-link-kind-color: #3fb950;
+}
+
+.dark .chat-markdown a[href^="https://github.com/"][href*="/issues/"] {
+  --paradev-link-kind-color: #8cb6f3;
+}
